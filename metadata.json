@@ -1,0 +1,6 @@
+{
+  "name": "THE STUDIO - 더 스튜디오",
+  "description": "전문 촬영 공간, 조명·음향 장비 및 스튜디오 예약 서비스를 제공하는 더 스튜디오 반응형 웹사이트입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
